@@ -2889,5 +2889,32 @@
     }
    ]
   }
- ]
+ ],
+ "quran_clips_added": {
+  "source": "everyayah.com Minshawy_Murattal_128kbps (verified same recording as existing clips: envelope correlation 1.0 on 4 clips)",
+  "encoding": "mono 44.1kHz 64kbps, no metadata; ranges are verse clips concatenated",
+  "files": [
+   "audio/quran/minshawi/002_004.mp3",
+   "audio/quran/minshawi/002_031.mp3",
+   "audio/quran/minshawi/002_185.mp3",
+   "audio/quran/minshawi/002_197.mp3",
+   "audio/quran/minshawi/002_274.mp3",
+   "audio/quran/minshawi/003_097.mp3",
+   "audio/quran/minshawi/006_038.mp3",
+   "audio/quran/minshawi/016_053.mp3",
+   "audio/quran/minshawi/017_013-014.mp3",
+   "audio/quran/minshawi/017_044.mp3",
+   "audio/quran/minshawi/018_066.mp3",
+   "audio/quran/minshawi/022_006-007.mp3",
+   "audio/quran/minshawi/023_014.mp3",
+   "audio/quran/minshawi/024_041.mp3",
+   "audio/quran/minshawi/033_040.mp3",
+   "audio/quran/minshawi/034_039.mp3",
+   "audio/quran/minshawi/039_009.mp3",
+   "audio/quran/minshawi/040_060.mp3",
+   "audio/quran/minshawi/049_013.mp3",
+   "audio/quran/minshawi/058_011.mp3",
+   "audio/quran/minshawi/073_004.mp3"
+  ]
+ }
 }
