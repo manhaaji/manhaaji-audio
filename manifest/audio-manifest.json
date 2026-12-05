@@ -2173,8 +2173,16 @@
    "key": "primary/g4/pri_g4_t1_religion/u1-l4-s1",
    "path": "audio/primary/g4/pri_g4_t1_religion/u1/04-zakat.mp3",
    "label": "🎧 استمع للدرس",
-   "status": "refs_not_parsed_needs_user_check",
-   "cited_refs": [],
+   "status": "all_cited_verses_have_recitation",
+   "cited_refs": [
+    {
+     "ref": "الْبَقَرَةُ:٤٣",
+     "surah": 2,
+     "ayah": 43,
+     "recitation_file": "audio/quran/minshawi/002_043.mp3",
+     "exists": true
+    }
+   ],
    "text_chars": 142,
    "segments": [
     {
@@ -2187,8 +2195,16 @@
    "key": "primary/g4/pri_g4_t1_religion/u2-l4-s1",
    "path": "audio/primary/g4/pri_g4_t1_religion/u2/04-shurut-zakat.mp3",
    "label": "🎧 استمع للدرس",
-   "status": "refs_not_parsed_needs_user_check",
-   "cited_refs": [],
+   "status": "all_cited_verses_have_recitation",
+   "cited_refs": [
+    {
+     "ref": "الْبَقَرَةُ:٤٣",
+     "surah": 2,
+     "ayah": 43,
+     "recitation_file": "audio/quran/minshawi/002_043.mp3",
+     "exists": true
+    }
+   ],
    "text_chars": 334,
    "segments": [
     {
@@ -2231,6 +2247,13 @@
      "ayah": 39,
      "recitation_file": "audio/quran/minshawi/034_039.mp3",
      "exists": false
+    },
+    {
+     "ref": "الْبَقَرَةُ:٢٧٤",
+     "surah": 2,
+     "ayah": 274,
+     "recitation_file": "audio/quran/minshawi/002_274.mp3",
+     "exists": false
     }
    ],
    "text_chars": 2288,
@@ -2259,8 +2282,16 @@
    "key": "primary/g5/pri_g5_t1_religion/u1-l4-s1",
    "path": "audio/primary/g5/pri_g5_t1_religion/u1/03-ramadan.mp3",
    "label": "🎧 استمع إلى الدرس",
-   "status": "refs_not_parsed_needs_user_check",
-   "cited_refs": [],
+   "status": "none",
+   "cited_refs": [
+    {
+     "ref": "الْبَقَرَةُ:١٨٥",
+     "surah": 2,
+     "ayah": 185,
+     "recitation_file": "audio/quran/minshawi/002_185.mp3",
+     "exists": false
+    }
+   ],
    "text_chars": 1002,
    "segments": [
     {
@@ -2301,7 +2332,7 @@
    "key": "primary/g5/pri_g5_t1_religion/u2-l7-s1",
    "path": "audio/primary/g5/pri_g5_t1_religion/u2/05-seeking-knowledge.mp3",
    "label": "🎧 استمع إلى الدرس",
-   "status": "all_cited_verses_have_recitation",
+   "status": "partial",
    "cited_refs": [
     {
      "ref": "العلق:١",
@@ -2309,6 +2340,13 @@
      "ayah": 1,
      "recitation_file": "audio/quran/minshawi/096_001.mp3",
      "exists": true
+    },
+    {
+     "ref": "المجادلة:١١",
+     "surah": 58,
+     "ayah": 11,
+     "recitation_file": "audio/quran/minshawi/058_011.mp3",
+     "exists": false
     }
    ],
    "text_chars": 2025,
@@ -2323,8 +2361,16 @@
    "key": "primary/g6/pri_g6_t1_religion/u1-l1-s1",
    "path": "audio/primary/g6/pri_g6_t1_religion/u1/01-aqeeda.mp3",
    "label": "🎧 استمع إلى الحوار",
-   "status": "refs_not_parsed_needs_user_check",
-   "cited_refs": [],
+   "status": "none",
+   "cited_refs": [
+    {
+     "ref": "الْبَقَرَةُ:٤",
+     "surah": 2,
+     "ayah": 4,
+     "recitation_file": "audio/quran/minshawi/002_004.mp3",
+     "exists": false
+    }
+   ],
    "text_chars": 851,
    "segments": [
     {
@@ -2434,10 +2480,24 @@
    "status": "none",
    "cited_refs": [
     {
+     "ref": "الْمُجَادَلَةُ:١١",
+     "surah": 58,
+     "ayah": 11,
+     "recitation_file": "audio/quran/minshawi/058_011.mp3",
+     "exists": false
+    },
+    {
      "ref": "الزُّمَرُ:٩",
      "surah": 39,
      "ayah": 9,
      "recitation_file": "audio/quran/minshawi/039_009.mp3",
+     "exists": false
+    },
+    {
+     "ref": "الْبَقَرَةُ:٣١",
+     "surah": 2,
+     "ayah": 31,
+     "recitation_file": "audio/quran/minshawi/002_031.mp3",
      "exists": false
     },
     {
@@ -2482,8 +2542,16 @@
    "key": "primary/g6/pri_g6_t1_religion/u3-l3-s1",
    "path": "audio/primary/g6/pri_g6_t1_religion/u3/03-hajj.mp3",
    "label": "🎧 استمع إلى نص الدرس",
-   "status": "refs_not_parsed_needs_user_check",
-   "cited_refs": [],
+   "status": "none",
+   "cited_refs": [
+    {
+     "ref": "الْبَقَرَةُ:١٩٧",
+     "surah": 2,
+     "ayah": 197,
+     "recitation_file": "audio/quran/minshawi/002_197.mp3",
+     "exists": false
+    }
+   ],
    "text_chars": 1498,
    "segments": [
     {
